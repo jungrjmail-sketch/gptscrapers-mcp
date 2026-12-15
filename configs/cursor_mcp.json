@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "twospace-web-scrapers": {
+      "url": "https://mcp.apify.com?tools=2space/b2b-domain-enricher,2space/shopify-store-intel,2space/polymarket-kalshi-odds-scraper,2space/reddit-posts-comments-scraper,2space/youtube-transcript-metadata-mcp,2space/sec-edgar-intelligence,2space/itunes-music-charts-scraper,2space/wikipedia-pageviews-trends-scraper"
+    }
+  }
+}
