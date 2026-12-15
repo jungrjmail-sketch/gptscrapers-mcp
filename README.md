@@ -1,9 +1,9 @@
-# 2Space GPTscrapers MCP Starter Kit (50 Pay-Per-Event Web Data Tools)
+# 2Space GPTscrapers MCP Starter Kit (55 Pay-Per-Event Web Data Tools)
 
-Connect **50 production web scrapers** directly to **Claude Desktop, Claude Code, Cursor, ChatGPT, and n8n** via [Apify MCP](https://mcp.apify.com) with **\$0/mo idle cost** (covered by Apify's free \$5/mo platform allowance).
+Connect **55 production web scrapers** directly to **Claude Desktop, Claude Code, Cursor, ChatGPT, and n8n** via [Apify MCP](https://mcp.apify.com) with **$0/mo idle cost** (covered by Apify's free $5/mo platform allowance).
 
 - **Directory & Zero-Login Live Browser Sandbox:** [https://gptscrapers.com/demos/](https://gptscrapers.com/demos/)
-- **All 50 Tools on Apify Store:** [https://apify.com/2space?fpr=ubkfx9](https://apify.com/2space?fpr=ubkfx9)
+- **All 55 Tools on Apify Store:** [https://apify.com/2space?fpr=ubkfx9](https://apify.com/2space?fpr=ubkfx9)
 - **Blog & Playbooks:** [https://gptscrapers.com/blog/](https://gptscrapers.com/blog/)
 
 ---
@@ -31,7 +31,7 @@ See [`configs/claude_desktop_config.json`](configs/claude_desktop_config.json), 
 
 ---
 
-## Featured 2Space MCP Actors (50 Public Total)
+## Featured 2Space MCP Actors (55 Public Total)
 
 | Category | Actor Slug | Live Page & Free Sandbox |
 | --- | --- | --- |
@@ -44,11 +44,11 @@ See [`configs/claude_desktop_config.json`](configs/claude_desktop_config.json), 
 | Music Charts | `2space/itunes-music-charts-scraper` | [gptscrapers.com/scrapers/itunes-music-charts-scraper/](https://gptscrapers.com/scrapers/itunes-music-charts-scraper/) |
 | Cultural Trends | `2space/wikipedia-pageviews-trends-scraper` | [gptscrapers.com/scrapers/wikipedia-pageviews-trends-scraper/](https://gptscrapers.com/scrapers/wikipedia-pageviews-trends-scraper/) |
 
-Full catalog of all 50 scrapers: [https://gptscrapers.com/](https://gptscrapers.com/)
+Full catalog of all 55 scrapers: [https://gptscrapers.com/](https://gptscrapers.com/)
 
 ---
 
 ## Pricing & License
 
-- **Idle cost:** \$0.00/mo — runs on demand via Pay-Per-Event pricing inside your included \$5/mo free [Apify account](https://apify.com?fpr=ubkfx9).
+- **Idle cost:** $0.00/mo — runs on demand via Pay-Per-Event pricing inside your included $5/mo free [Apify account](https://apify.com?fpr=ubkfx9).
 - **License:** MIT ([`LICENSE`](LICENSE)).
