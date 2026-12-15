@@ -31,6 +31,22 @@ See [`configs/claude_desktop_config.json`](configs/claude_desktop_config.json), 
 
 ---
 
+## Local Stdio / Docker MCP Server (Zero Config Required)
+
+This repository also ships a runnable Node.js (`src/index.mjs`) + `Dockerfile` MCP server that starts with **no required API keys**. Out of the box it searches all 55 2Space scrapers offline and runs live browser-sandbox previews via `https://gptscrapers.com/api/live-sandbox`; set optional `APIFY_TOKEN` to run full datasets on Apify Cloud via `run_2space_actor`.
+
+```bash
+# Run locally over stdio
+npm install
+npm start
+
+# Or run via Docker
+docker build -t gptscrapers-mcp .
+docker run -i --rm -e APIFY_TOKEN="$APIFY_TOKEN" gptscrapers-mcp
+```
+
+---
+
 ## Featured 2Space MCP Actors (55 Public Total)
 
 | Category | Actor Slug | Live Page & Free Sandbox |

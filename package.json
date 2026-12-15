@@ -1,0 +1,17 @@
+{
+  "name": "gptscrapers-mcp",
+  "version": "1.0.0",
+  "description": "Remote Pay-Per-Event & local stdio MCP server connecting Claude, Cursor, ChatGPT & n8n to 55 2Space web scrapers.",
+  "type": "module",
+  "license": "MIT",
+  "main": "src/index.mjs",
+  "bin": {
+    "gptscrapers-mcp": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  }
+}
