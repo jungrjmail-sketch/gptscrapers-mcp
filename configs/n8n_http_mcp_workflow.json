@@ -1,0 +1,17 @@
+{
+  "name": "2Space MCP Trend & B2B Intelligence Starter",
+  "nodes": [
+    {
+      "id": "mcp-client",
+      "name": "2Space Apify MCP Client",
+      "type": "@n8n/n8n-nodes-langchain.mcpClientTool",
+      "typeVersion": 1,
+      "position": [380, 260],
+      "parameters": {
+        "sseEndpoint": "https://mcp.apify.com?tools=2space/b2b-domain-enricher,2space/shopify-store-intel,2space/polymarket-kalshi-odds-scraper,2space/reddit-posts-comments-scraper,2space/youtube-transcript-metadata-mcp,2space/sec-edgar-intelligence",
+        "authentication": "bearerAuth"
+      }
+    }
+  ],
+  "notes": "Paste your Apify API token into n8n Bearer Credentials and connect this MCP Client Tool node to any n8n AI Agent node."
+}
