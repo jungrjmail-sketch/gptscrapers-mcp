@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.gptscrapers/gptscrapers-mcp",
+  "title": "2Space GPTscrapers (55 Live Web Scrapers)",
+  "description": "Zero-signup MCP server with 55 live web scrapers: B2B leads, SEC EDGAR, Shopify, PubMed, DeFiLlama, GitHub, jobs, news & more.",
+  "websiteUrl": "https://gptscrapers.com/",
+  "repository": {
+    "url": "https://github.com/jungrjmail-sketch/gptscrapers-mcp",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "icons": [
+    {
+      "src": "https://gptscrapers.com/icons/logo-2space-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "gptscrapers-mcp",
+      "version": "1.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gptscrapers.com/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=actors,2space/b2b-domain-enricher,2space/shopify-store-intel,2space/polymarket-kalshi-odds-scraper,2space/pubmed-biomedical-scraper,2space/sec-edgar-intelligence"
+    }
+  ]
+}
